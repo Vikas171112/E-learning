@@ -7,7 +7,7 @@
 
 This is a **MERN** stack Subscription based Online Learning Platform with content based recommendation system.
 
-[Project Demo Video Link](https://drive.google.com/file/d/18vreMcZctCm2B5kgurNnIZDMwJrNGuz8/view?usp=sharing)
+
 
 <br/>
 <br/>
