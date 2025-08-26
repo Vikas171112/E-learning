@@ -36,7 +36,7 @@ This is a **MERN** stack Subscription based Online Learning Platform with conten
 
 ## Deployed On :
 
-<img src="./e-learning/src/assets/images/Render.png" height=28 alt="Render">
+28 alt="Render">
 
 <br/>
 <br/>
