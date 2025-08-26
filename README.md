@@ -36,7 +36,7 @@ This is a **MERN** stack Subscription based Online Learning Platform with conten
 
 ## Deployed On :
 
-28 alt="Render">
+
 
 <br/>
 <br/>
